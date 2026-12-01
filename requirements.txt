@@ -1,2 +1,0 @@
-pyrfc3339
-requests
