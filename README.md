@@ -58,7 +58,6 @@ The notebook was run with Python 3.11.7. It needs a CUDA GPU, since the boundary
    pip install torch torchvision pandas numpy matplotlib pillow tqdm wandb plotly torchsummary torchview
    ```
 
-   `requirements.txt` belongs to the separate script listed below, not to the model.
 2. Add the files the notebook imports but this repo does not include: `dataset.py` (the `Fashion` class), `utils/seed.py` (`seed_everything` and `worker_init_fn`), `architectures/Encoder.csv` and the data folders. The notebook output prints the full encoder table, so the CSV can be rebuilt from it.
 3. Create a `checkpoints/` folder. Set `USE_WANDB = False` to train without Weights & Biases.
 4. Run the cells in order. The cell that sets `criterion` runs the training loop. If `checkpoints/` is not empty, it resumes from a checkpoint whose name is hard-coded in that cell.
@@ -70,4 +69,3 @@ Trained checkpoints are not in the repo.
 
 - `main.ipynb`: the model, data loading, training loop and evaluation, with saved outputs.
 - `cutout.jpg`: the sample output shown above.
-- `main.py`, `body.py`, `requirements.txt`, `.github/workflows/submit-to-b12.yml`: a small separate script that sends a signed HTTP request from GitHub Actions. It is not part of the model.
